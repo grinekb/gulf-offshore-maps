@@ -1,6 +1,7 @@
 {
- "updated": "2026-11-30 07:15 CT",
+ "updated": "2026-12-01 07:13 CT",
  "dates": [
+  "2026-12-01",
   "2026-11-30",
   "2026-11-29",
   "2026-11-28",
@@ -9,6 +10,49 @@
   "2026-11-25"
  ],
  "days": [
+  {
+   "date": "2026-12-01",
+   "dow": "Tue Dec 1, 2026",
+   "maps": [
+    "chl_gulf",
+    "chl_perdido",
+    "currents_gulf",
+    "currents_perdido",
+    "salinity_gulf",
+    "salinity_perdido",
+    "salinity_sat_gulf",
+    "salinity_sat_perdido",
+    "ssh_gulf",
+    "ssh_perdido",
+    "sst_alt_gulf",
+    "sst_alt_perdido",
+    "sst_blend_gulf",
+    "sst_blend_perdido",
+    "sst_gulf",
+    "sst_perdido"
+   ],
+   "picks_img": true,
+   "values": [
+    "chl",
+    "currents",
+    "salinity",
+    "salinity_sat",
+    "ssh",
+    "sst",
+    "sst_alt",
+    "sst_blend"
+   ],
+   "bytes": 2262876,
+   "picks": {
+    "marlin": "28°22.5'N 85°52.5'W · 143 nm @ 142° · near Buoy 42039",
+    "wahoo": "30°03.6'N 86°48.6'W · 41 nm @ 107° · near Oriskany",
+    "mahi": "28°48.0'N 88°10.5'W · 93 nm @ 200° · near Horn Mountain",
+    "tuna": "28°09.2'N 89°06.2'W · 150 nm @ 213° · near Ursa"
+   },
+   "fallback": {},
+   "moon": "Last Quarter 45%",
+   "rating": 2
+  },
   {
    "date": "2026-11-30",
    "dow": "Mon Nov 30, 2026",
