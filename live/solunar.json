@@ -3,53 +3,9 @@
  "lat": 30.2583,
  "lon": -87.5567,
  "tz": "America/Chicago (CT)",
- "generated": "2026-12-02 07:16 CT",
+ "generated": "2026-12-03 07:15 CT",
  "method": "Majors = moon overhead/underfoot \u00b11 h; minors = moonrise/moonset \u00b130 min (PyEphem). Rating 1-3: +1 near new/full moon, +1 if a period lines up with sunrise/sunset.",
  "days": [
-  {
-   "date": "2026-12-02",
-   "dow": "Wed",
-   "sunrise": "6:29 AM",
-   "sunset": "4:49 PM",
-   "moon_phase": "Waning Crescent",
-   "illumination_pct": 34,
-   "moon_age_days": 23.5,
-   "rating": 2,
-   "periods": [
-    {
-     "type": "minor",
-     "event": "Moonrise",
-     "center": "2026-12-02T00:33-06:00",
-     "start": "2026-12-02T00:03-06:00",
-     "end": "2026-12-02T01:03-06:00",
-     "label": "12:03 AM \u2013 1:03 AM"
-    },
-    {
-     "type": "major",
-     "event": "Moon overhead",
-     "center": "2026-12-02T06:45-06:00",
-     "start": "2026-12-02T05:45-06:00",
-     "end": "2026-12-02T07:45-06:00",
-     "label": "5:45 AM \u2013 7:45 AM"
-    },
-    {
-     "type": "minor",
-     "event": "Moonset",
-     "center": "2026-12-02T12:50-06:00",
-     "start": "2026-12-02T12:20-06:00",
-     "end": "2026-12-02T13:20-06:00",
-     "label": "12:20 PM \u2013 1:20 PM"
-    },
-    {
-     "type": "major",
-     "event": "Moon underfoot",
-     "center": "2026-12-02T19:07-06:00",
-     "start": "2026-12-02T18:07-06:00",
-     "end": "2026-12-02T20:07-06:00",
-     "label": "6:07 PM \u2013 8:07 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "dow": "Thu",
@@ -311,6 +267,42 @@
      "start": "2026-12-08T22:50-06:00",
      "end": "2026-12-09T00:50-06:00",
      "label": "10:50 PM \u2013 12:50 AM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "dow": "Wed",
+   "sunrise": "6:34 AM",
+   "sunset": "4:50 PM",
+   "moon_phase": "New Moon",
+   "illumination_pct": 1,
+   "moon_age_days": 0.7,
+   "rating": 3,
+   "periods": [
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-09T07:17-06:00",
+     "start": "2026-12-09T06:47-06:00",
+     "end": "2026-12-09T07:47-06:00",
+     "label": "6:47 AM \u2013 7:47 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-09T12:16-06:00",
+     "start": "2026-12-09T11:16-06:00",
+     "end": "2026-12-09T13:16-06:00",
+     "label": "11:16 AM \u2013 1:16 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-09T17:15-06:00",
+     "start": "2026-12-09T16:45-06:00",
+     "end": "2026-12-09T17:45-06:00",
+     "label": "4:45 PM \u2013 5:45 PM"
     }
    ]
   }

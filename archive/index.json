@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-02 07:16 CT",
+ "updated": "2026-12-03 07:15 CT",
  "dates": [
+  "2026-12-03",
   "2026-12-02",
   "2026-12-01",
   "2026-11-30",
@@ -11,6 +12,48 @@
   "2026-11-25"
  ],
  "days": [
+  {
+   "date": "2026-12-03",
+   "dow": "Thu Dec 3, 2026",
+   "maps": [
+    "chl_gulf",
+    "chl_perdido",
+    "currents_gulf",
+    "currents_perdido",
+    "salinity_gulf",
+    "salinity_perdido",
+    "salinity_sat_gulf",
+    "salinity_sat_perdido",
+    "ssh_gulf",
+    "ssh_perdido",
+    "sst_alt_gulf",
+    "sst_alt_perdido",
+    "sst_blend_gulf",
+    "sst_blend_perdido",
+    "sst_gulf",
+    "sst_perdido"
+   ],
+   "picks_img": true,
+   "values": [
+    "chl",
+    "currents",
+    "salinity",
+    "salinity_sat",
+    "ssh",
+    "sst",
+    "sst_alt",
+    "sst_blend"
+   ],
+   "bytes": 2234629,
+   "picks": {
+    "marlin": "27°07.5'N 86°52.5'W · 192 nm @ 169° · near Lloyd Ridge",
+    "wahoo": "30°04.5'N 86°49.5'W · 40 nm @ 106° · near Oriskany",
+    "tuna": "28°34.4'N 87°56.1'W · 103 nm @ 191° · near Appomattox"
+   },
+   "fallback": {},
+   "moon": "Waning Crescent 25%",
+   "rating": 2
+  },
   {
    "date": "2026-12-02",
    "dow": "Wed Dec 2, 2026",
