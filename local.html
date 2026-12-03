@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Local</title>
+<!-- Source: /workspace/gulf-maps/local/local.html (copied to the GitHub Pages root as local.html).
+     Reads posts.json at the site root. Independent of the daily map pipeline
+     (run_daily.sh / publish_live.sh / live/ / archive/). Do not add these files
+     to publish_live.sh's git add list. -->
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b1020;color:#e8ecf4;font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:10px 12px 28px}
+h1{font-size:20px;margin:4px 0 2px}
+.sub{color:#aeb8cc;font-size:12.5px}
+.hdr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:6px 16px;margin:4px 0 10px}
+.sec{margin:16px 0 8px;font-size:13px;font-weight:700;color:#aeb8cc;text-transform:uppercase;letter-spacing:.04em}
+.post{background:#121a30;border:1px solid #2a3350;border-radius:10px;padding:14px 16px;margin:8px 0}
+.post h2{font-size:18px;line-height:1.3;margin:8px 0 6px;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:#aeb8cc;font-size:13px}
+.tag{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700;letter-spacing:.02em;border:1px solid #3a4670;background:#182038;color:#e8ecf4}
+.tag.Fishing{border-color:#4fc3f7;color:#4fc3f7}
+.tag.Conservation{border-color:#aed581;color:#aed581}
+.tag.Boating{border-color:#7da2ff;color:#7da2ff}
+.tag.Captains{border-color:#ffcc4d;color:#ffcc4d}
+.tag.Community{border-color:#e8a0c0;color:#e8a0c0}
+.summary{margin:10px 0 12px;font-size:15px;line-height:1.55}
+.read{display:inline-block;background:#2f6fed;border:1px solid #2f6fed;color:#fff;border-radius:8px;padding:9px 14px;font-size:14px;font-weight:700;text-decoration:none}
+.read:hover{filter:brightness(1.08)}
+.read:focus{outline:2px solid #ffcc4d;outline-offset:2px}
+.img{display:block;width:100%;max-height:280px;object-fit:cover;border-radius:8px;margin:10px 0 4px;background:#0d1120}
+.err,.empty{background:#121a30;border:1px solid #2a3350;border-radius:10px;padding:14px 16px;margin:8px 0;color:#aeb8cc}
+.foot{color:#aeb8cc;font-size:12px;line-height:1.45;margin:18px 0 8px}
+.foot a{color:#7da2ff;text-decoration:none}.foot a:hover{text-decoration:underline}
+@media (max-width:560px){
+  h1{font-size:22px}
+  .post{padding:12px}
+  .post h2{font-size:17px}
+  .read{width:100%;text-align:center}
+}
+</style></head><body><div class="w">
+<div class="hdr">
+  <div>
+    <h1>Local</h1>
+    <div class="sub" id="stamp">Fishing and coastal news near Orange Beach, the Alabama Gulf, and Northwest Florida.</div>
+  </div>
+  <div class="sub" id="updated"></div>
+</div>
+<div id="latest"><div class="sub">Loading local news…</div></div>
+<div id="archive"></div>
+<div class="foot">Summaries are written in our own words. Use the button on each post to read the full story at the original source. This is a selected local feed, not a complete news wire. Not for navigation or official regulations — confirm seasons and limits with ADCNR, FWC, or NOAA before you fish.</div>
+</div>
+<script>
+(function(){
+function el(id){return document.getElementById(id);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
+function tagClass(cat){
+  if(cat==="Fishing")return "Fishing";
+  if(cat==="Conservation")return "Conservation";
+  if(cat==="Boating industry")return "Boating";
+  if(cat==="Captains & Reports")return "Captains";
+  if(cat==="Community")return "Community";
+  return "";
+}
+function parseDate(s){if(!s)return null;var d=new Date(s);return isNaN(d.getTime())?null:d;}
+function fmtDate(s){
+  var d=parseDate(s);
+  if(!d)return "";
+  return d.toLocaleDateString("en-US",{timeZone:"America/Chicago",weekday:"short",month:"short",day:"numeric",year:"numeric"});
+}
+function isRecent(s, days){
+  var d=parseDate(s);if(!d)return false;
+  return (Date.now()-d.getTime())<=days*24*3600*1000;
+}
+function card(p){
+  var src=p.source||"the source";
+  var url=p.source_url||"";
+  var h='<article class="post">';
+  h+='<div class="meta">';
+  if(p.category)h+='<span class="tag '+tagClass(p.category)+'">'+esc(p.category)+'</span>';
+  if(p.published)h+='<span>'+esc(fmtDate(p.published))+'</span>';
+  if(p.source)h+='<span>'+esc(p.source)+'</span>';
+  h+='</div>';
+  h+='<h2>'+esc(p.headline||"Untitled")+'</h2>';
+  if(p.image)h+='<img class="img" src="'+esc(p.image)+'" alt="'+esc(p.image_alt||"")+'" loading="lazy">';
+  if(p.summary)h+='<p class="summary">'+esc(p.summary)+'</p>';
+  if(url)h+='<a class="read" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Read the full story at '+esc(src)+'</a>';
+  h+='</article>';
+  return h;
+}
+function section(title, posts, emptyText){
+  if(!posts.length){
+    return emptyText?'<div class="sec">'+esc(title)+'</div><div class="empty">'+esc(emptyText)+'</div>':'';
+  }
+  return '<div class="sec">'+esc(title)+'</div>'+posts.map(card).join("");
+}
+function render(data){
+  var posts=(data&&data.posts?data.posts.slice():[]).filter(function(p){return p&&p.headline;});
+  posts.sort(function(a,b){
+    var da=parseDate(a.published||a.added), db=parseDate(b.published||b.added);
+    return (db?db.getTime():0)-(da?da.getTime():0);
+  });
+  var latest=[], earlier=[];
+  posts.forEach(function(p){if(isRecent(p.published||p.added,14))latest.push(p);else earlier.push(p);});
+  // If everything is older than 14 days, still show the newest ones up top.
+  if(!latest.length&&posts.length){latest=posts.slice(0,5);earlier=posts.slice(5);}
+  el("latest").innerHTML=section("Latest", latest, "No local stories are posted yet.");
+  el("archive").innerHTML=section("Earlier posts", earlier, earlier.length?"":(posts.length?"Older stories will appear here as the feed grows.":""));
+  var u=data&&data.updated?fmtDate(data.updated):"";
+  el("updated").textContent=u?"Updated "+u:"";
+}
+var V=Math.floor(Date.now()/600000);
+fetch("posts.json?v="+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(render)
+  .catch(function(){el("latest").innerHTML='<div class="err">Local news could not be loaded. Try refreshing the page.</div>';});
+el("stamp").textContent="Fishing and coastal news near Orange Beach, the Alabama Gulf, and Northwest Florida. Viewed "+
+  new Date().toLocaleString("en-US",{timeZone:"America/Chicago",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" CT.";
+})();
+</script></body></html>
