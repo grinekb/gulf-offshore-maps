@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-05",
+ "generated_ct": "2026-12-05 07:15 CT",
+ "layers": {
+  "sst": {
+   "label": "SST",
+   "image_time": "Wed Dec 2 1:27 AM CT",
+   "source": "NOAA CoastWatch ERDDAP noaacwLEOACSPOSSTL3SnrtPMNight 2026-12-02",
+   "files": {
+    "gulf": "sst_gulf.png",
+    "perdido": "sst_perdido.png"
+   },
+   "data_date": "2026-12-02",
+   "fallback": false
+  },
+  "sst_alt": {
+   "label": "SST alt pass",
+   "image_time": "Wed Dec 2 10:14 AM CT",
+   "source": "NOAA CoastWatch ERDDAP noaacwLEOACSPOSSTL3SnrtAMDay 2026-12-02",
+   "files": {
+    "gulf": "sst_alt_gulf.png",
+    "perdido": "sst_alt_perdido.png"
+   },
+   "data_date": "2026-12-02",
+   "fallback": false
+  },
+  "sst_blend": {
+   "label": "SST blend",
+   "image_time": "2026-12-03 (daily analysis)",
+   "source": "noaacwBLENDEDsstDNDaily (Geo-Polar 5 km, gap-free) via ERDDAP",
+   "files": {
+    "gulf": "sst_blend_gulf.png",
+    "perdido": "sst_blend_perdido.png"
+   },
+   "data_date": "2026-12-03",
+   "fallback": false
+  },
+  "chl": {
+   "label": "Chlorophyll",
+   "image_time": "composite 2026-12-01 to 2026-12-01",
+   "source": "NOAA CoastWatch ERDDAP (OLCI, MODIS, VIIRS chlorophyll)",
+   "files": {
+    "gulf": "chl_gulf.png",
+    "perdido": "chl_perdido.png"
+   },
+   "data_date": "2026-12-01",
+   "fallback": false
+  },
+  "currents": {
+   "label": "Currents",
+   "image_time": "Fri Dec 4 6:00 PM CT",
+   "source": "NOAA NCEP RTOFS rtofs_20261205_n000_prog.nc",
+   "files": {
+    "gulf": "currents_gulf.png",
+    "perdido": "currents_perdido.png"
+   },
+   "data_date": "2026-12-05",
+   "fallback": false
+  },
+  "salinity": {
+   "label": "Salinity",
+   "image_time": "Fri Dec 4 6:00 PM CT",
+   "source": "NOAA NCEP RTOFS rtofs_20261205_n000_prog.nc",
+   "files": {
+    "gulf": "salinity_gulf.png",
+    "perdido": "salinity_perdido.png"
+   },
+   "data_date": "2026-12-05",
+   "fallback": false
+  },
+  "ssh": {
+   "label": "Altimetry",
+   "image_time": "2026-12-02",
+   "source": "NOAA CoastWatch ERDDAP noaacwBLENDEDsshDaily + noaacwBLENDEDNRTcurrentsDaily",
+   "files": {
+    "gulf": "ssh_gulf.png",
+    "perdido": "ssh_perdido.png"
+   },
+   "data_date": "2026-12-02",
+   "fallback": true,
+   "fallback_kind": "prior_day",
+   "fallback_from": "2026-12-04",
+   "fallback_reason": "server down (coastwatch.noaa.gov)"
+  },
+  "salinity_sat": {
+   "label": "Salinity satellite",
+   "image_time": "2026-12-02",
+   "source": "noaacwSMAPsssDaily (SMAP 0.25\u00b0) via ERDDAP",
+   "files": {
+    "gulf": "salinity_sat_gulf.png",
+    "perdido": "salinity_sat_perdido.png"
+   },
+   "data_date": "2026-12-02",
+   "fallback": true,
+   "fallback_kind": "prior_day",
+   "fallback_from": "2026-12-04",
+   "fallback_reason": "server down (coastwatch.noaa.gov)"
+  }
+ },
+ "errors": {
+  "ssh": "server down (coastwatch.noaa.gov)"
+ }
+}
