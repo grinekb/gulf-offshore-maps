@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-06",
+ "origin": {
+  "name": "Perdido Pass",
+  "lat": 30.2583,
+  "lon": -87.5567
+ },
+ "notes": [
+  "Spot picks are rule-of-thumb reads of the maps, to be checked against Hilton's for the 30-day comparison."
+ ],
+ "sst_pass": {
+  "dataset": "noaacwLEOACSPOSSTL3SnrtAMDay",
+  "image_time": "Sat Dec 5 8:52 AM CT",
+  "clear_pct_perdido": 76
+ },
+ "sst_breaks": [
+  {
+   "lat": 28.775,
+   "lon": -89.275,
+   "ll": "28\u00b046.5'N 89\u00b016.5'W",
+   "nm": 126.5,
+   "bearing": 226,
+   "depth_ft": 423,
+   "near": {
+    "name": "Mars",
+    "nm": 36.5
+   },
+   "cold_f": 71.2,
+   "warm_f": 76.3,
+   "break_f_per_nm": 0.27
+  },
+  {
+   "lat": 29.075,
+   "lon": -88.825,
+   "ll": "29\u00b004.5'N 88\u00b049.5'W",
+   "nm": 97.1,
+   "bearing": 223,
+   "depth_ft": 381,
+   "near": {
+    "name": "Ram Powell",
+    "nm": 38.5
+   },
+   "cold_f": 71.0,
+   "warm_f": 76.5,
+   "break_f_per_nm": 0.22
+  },
+  {
+   "lat": 28.875,
+   "lon": -88.975,
+   "ll": "28\u00b052.5'N 88\u00b058.5'W",
+   "nm": 111.3,
+   "bearing": 222,
+   "depth_ft": 794,
+   "near": {
+    "name": "Na Kika",
+    "nm": 41.9
+   },
+   "cold_f": 72.9,
+   "warm_f": 76.9,
+   "break_f_per_nm": 0.2
+  },
+  {
+   "lat": 28.775,
+   "lon": -89.525,
+   "ll": "28\u00b046.5'N 89\u00b031.5'W",
+   "nm": 136.0,
+   "bearing": 230,
+   "depth_ft": 299,
+   "near": {
+    "name": "Mars",
+    "nm": 39.7
+   },
+   "cold_f": 70.2,
+   "warm_f": 75.2,
+   "break_f_per_nm": 0.2
+  },
+  {
+   "lat": 28.575,
+   "lon": -89.525,
+   "ll": "28\u00b034.5'N 89\u00b031.5'W",
+   "nm": 144.3,
+   "bearing": 226,
+   "depth_ft": 564,
+   "near": {
+    "name": "Mars",
+    "nm": 29.1
+   },
+   "cold_f": 72.5,
+   "warm_f": 76.1,
+   "break_f_per_nm": 0.16
+  },
+  {
+   "lat": 30.075,
+   "lon": -86.925,
+   "ll": "30\u00b004.5'N 86\u00b055.5'W",
+   "nm": 34.6,
+   "bearing": 108,
+   "depth_ft": 312,
+   "near": {
+    "name": "Oriskany",
+    "nm": 4.7
+   },
+   "cold_f": 70.8,
+   "warm_f": 75.1,
+   "break_f_per_nm": 0.16
+  }
+ ],
+ "sst_breaks_source": "noaacwBLENDEDsstDNDaily (Geo-Polar 5 km, gap-free) 2026-12-04",
+ "chl_edges": [
+  {
+   "lat": 28.95,
+   "lon": -89.0,
+   "ll": "28\u00b057.0'N 89\u00b000.0'W",
+   "nm": 108.8,
+   "bearing": 224,
+   "depth_ft": 302,
+   "near": {
+    "name": "Na Kika",
+    "nm": 45.4
+   },
+   "clear_mgm3": 0.25,
+   "green_mgm3": 4.63
+  },
+  {
+   "lat": 28.8,
+   "lon": -89.263,
+   "ll": "28\u00b048.0'N 89\u00b015.8'W",
+   "nm": 124.9,
+   "bearing": 226,
+   "depth_ft": 404,
+   "near": {
+    "name": "Mars",
+    "nm": 37.9
+   },
+   "clear_mgm3": 0.29,
+   "green_mgm3": 3.58
+  },
+  {
+   "lat": 28.5,
+   "lon": -89.6,
+   "ll": "28\u00b030.0'N 89\u00b036.0'W",
+   "nm": 150.2,
+   "bearing": 226,
+   "depth_ft": 1683,
+   "near": {
+    "name": "Mars",
+    "nm": 28.1
+   },
+   "clear_mgm3": 0.28,
+   "green_mgm3": 1.04
+  },
+  {
+   "lat": 28.688,
+   "lon": -89.488,
+   "ll": "28\u00b041.3'N 89\u00b029.3'W",
+   "nm": 138.1,
+   "bearing": 227,
+   "depth_ft": 371,
+   "near": {
+    "name": "Mars",
+    "nm": 34.1
+   },
+   "clear_mgm3": 0.3,
+   "green_mgm3": 1.07
+  },
+  {
+   "lat": 28.125,
+   "lon": -89.9,
+   "ll": "28\u00b007.5'N 89\u00b054.0'W",
+   "nm": 177.4,
+   "bearing": 224,
+   "depth_ft": 1706,
+   "near": {
+    "name": "Mars",
+    "nm": 35.9
+   },
+   "clear_mgm3": 0.26,
+   "green_mgm3": 1.01
+  }
+ ],
+ "chl_passes": [
+  "Sentinel-3A OLCI 2026-12-03",
+  "Sentinel-3B OLCI 2026-12-03"
+ ],
+ "altimetry": {
+  "high": {
+   "lat": 26.875,
+   "lon": -87.375,
+   "ll": "26\u00b052.5'N 87\u00b022.5'W",
+   "nm": 203.4,
+   "bearing": 177,
+   "depth_ft": 9361,
+   "near": {
+    "name": "Lloyd Ridge",
+    "nm": 44.0
+   },
+   "sla_cm": 28.8
+  },
+  "low": {
+   "lat": 26.375,
+   "lon": -88.875,
+   "ll": "26\u00b022.5'N 88\u00b052.5'W",
+   "nm": 243.3,
+   "bearing": 197,
+   "depth_ft": 8983,
+   "near": {
+    "name": "Ursa",
+    "nm": 107.5
+   },
+   "sla_cm": -26.4
+  },
+  "edges": [
+   {
+    "lat": 27.125,
+    "lon": -88.125,
+    "ll": "27\u00b007.5'N 88\u00b007.5'W",
+    "nm": 190.5,
+    "bearing": 189,
+    "depth_ft": 8875,
+    "near": {
+     "name": "Lloyd Ridge",
+     "nm": 68.4
+    },
+    "low_cm": -5.0,
+    "high_cm": 12.7
+   },
+   {
+    "lat": 27.125,
+    "lon": -86.625,
+    "ll": "27\u00b007.5'N 86\u00b037.5'W",
+    "nm": 194.4,
+    "bearing": 165,
+    "depth_ft": 10122,
+    "near": {
+     "name": "Lloyd Ridge",
+     "nm": 25.9
+    },
+    "low_cm": 2.7,
+    "high_cm": 22.1
+   },
+   {
+    "lat": 27.625,
+    "lon": -86.625,
+    "ll": "27\u00b037.5'N 86\u00b037.5'W",
+    "nm": 165.5,
+    "bearing": 163,
+    "depth_ft": 10184,
+    "near": {
+     "name": "Lloyd Ridge",
+     "nm": 17.4
+    },
+    "low_cm": 1.5,
+    "high_cm": 20.2
+   }
+  ]
+ },
+ "currents": [
+  {
+   "lat": 26.948,
+   "lon": -87.44,
+   "ll": "26\u00b056.9'N 87\u00b026.4'W",
+   "nm": 198.9,
+   "bearing": 178,
+   "depth_ft": 9416,
+   "near": {
+    "name": "Lloyd Ridge",
+    "nm": 42.7
+   },
+   "knots": 2.1,
+   "toward_deg": 70
+  },
+  {
+   "lat": 28.294,
+   "lon": -89.44,
+   "ll": "28\u00b017.7'N 89\u00b026.4'W",
+   "nm": 153.7,
+   "bearing": 220,
+   "depth_ft": 2950,
+   "near": {
+    "name": "Mars",
+    "nm": 13.7
+   },
+   "knots": 1.18,
+   "toward_deg": 339
+  },
+  {
+   "lat": 27.019,
+   "lon": -88.0,
+   "ll": "27\u00b001.1'N 88\u00b000.0'W",
+   "nm": 195.9,
+   "bearing": 187,
+   "depth_ft": 9000,
+   "near": {
+    "name": "Lloyd Ridge",
+    "nm": 64.6
+   },
+   "knots": 1.14,
+   "toward_deg": 47
+  }
+ ],
+ "older_layers": {},
+ "rig_sst": [
+  {
+   "lat": 29.229,
+   "lon": -87.781,
+   "ll": "29\u00b013.7'N 87\u00b046.9'W",
+   "nm": 62.9,
+   "bearing": 191,
+   "depth_ft": 1782,
+   "near": {
+    "name": "Petronius",
+    "nm": 0.0
+   },
+   "rig": "Petronius",
+   "sst_f": 75.5
+  },
+  {
+   "lat": 29.108,
+   "lon": -87.944,
+   "ll": "29\u00b006.5'N 87\u00b056.6'W",
+   "nm": 72.0,
+   "bearing": 196,
+   "depth_ft": 3202,
+   "near": {
+    "name": "Marlin TLP",
+    "nm": 0.0
+   },
+   "rig": "Marlin TLP",
+   "sst_f": 75.8
+  },
+  {
+   "lat": 29.061,
+   "lon": -88.092,
+   "ll": "29\u00b003.6'N 88\u00b005.5'W",
+   "nm": 77.1,
+   "bearing": 201,
+   "depth_ft": 3212,
+   "near": {
+    "name": "Ram Powell",
+    "nm": 0.0
+   },
+   "rig": "Ram Powell",
+   "sst_f": 76.1
+  },
+  {
+   "lat": 28.866,
+   "lon": -88.056,
+   "ll": "28\u00b052.0'N 88\u00b003.4'W",
+   "nm": 87.6,
+   "bearing": 197,
+   "depth_ft": 5473,
+   "near": {
+    "name": "Horn Mountain",
+    "nm": 0.0
+   },
+   "rig": "Horn Mountain",
+   "sst_f": 77.2
+  },
+  {
+   "lat": 28.573,
+   "lon": -87.934,
+   "ll": "28\u00b034.4'N 87\u00b056.1'W",
+   "nm": 103.1,
+   "bearing": 191,
+   "depth_ft": 7464,
+   "near": {
+    "name": "Appomattox",
+    "nm": 0.0
+   },
+   "rig": "Appomattox",
+   "sst_f": 77.9
+  },
+  {
+   "lat": 28.521,
+   "lon": -88.289,
+   "ll": "28\u00b031.3'N 88\u00b017.3'W",
+   "nm": 111.1,
+   "bearing": 200,
+   "depth_ft": 6359,
+   "near": {
+    "name": "Na Kika",
+    "nm": 0.0
+   },
+   "rig": "Na Kika",
+   "sst_f": 78.0
+  },
+  {
+   "lat": 28.341,
+   "lon": -88.266,
+   "ll": "28\u00b020.5'N 88\u00b015.9'W",
+   "nm": 120.9,
+   "bearing": 198,
+   "depth_ft": 6582,
+   "near": {
+    "name": "Blind Faith",
+    "nm": 0.0
+   },
+   "rig": "Blind Faith",
+   "sst_f": 78.4
+  },
+  {
+   "lat": 28.267,
+   "lon": -88.399,
+   "ll": "28\u00b016.0'N 88\u00b023.9'W",
+   "nm": 127.4,
+   "bearing": 200,
+   "depth_ft": 6076,
+   "near": {
+    "name": "Thunder Hawk",
+    "nm": 0.0
+   },
+   "rig": "Thunder Hawk",
+   "sst_f": 78.5
+  },
+  {
+   "lat": 28.154,
+   "lon": -89.104,
+   "ll": "28\u00b009.2'N 89\u00b006.2'W",
+   "nm": 150.1,
+   "bearing": 213,
+   "depth_ft": 3822,
+   "near": {
+    "name": "Ursa",
+    "nm": 0.0
+   },
+   "rig": "Ursa",
+   "sst_f": 76.5
+  },
+  {
+   "lat": 28.169,
+   "lon": -89.223,
+   "ll": "28\u00b010.2'N 89\u00b013.4'W",
+   "nm": 152.8,
+   "bearing": 215,
+   "depth_ft": 3028,
+   "near": {
+    "name": "Mars",
+    "nm": 0.0
+   },
+   "rig": "Mars",
+   "sst_f": 76.6
+  }
+ ],
+ "best": {
+  "wahoo": {
+   "lat": 30.075,
+   "lon": -86.925,
+   "ll": "30\u00b004.5'N 86\u00b055.5'W",
+   "nm": 34.6,
+   "bearing": 108,
+   "depth_ft": 312,
+   "near": {
+    "name": "Oriskany",
+    "nm": 4.7
+   },
+   "cold_f": 70.8,
+   "warm_f": 75.1,
+   "break_f_per_nm": 0.16,
+   "why": "Strongest temperature break with warm side 75.1\u00b0F (cold side 70.8\u00b0F); wahoo key on sharp edges."
+  },
+  "mahi": {
+   "lat": 28.8,
+   "lon": -89.263,
+   "ll": "28\u00b048.0'N 89\u00b015.8'W",
+   "nm": 124.9,
+   "bearing": 226,
+   "depth_ft": 404,
+   "near": {
+    "name": "Mars",
+    "nm": 37.9
+   },
+   "clear_mgm3": 0.29,
+   "green_mgm3": 3.58,
+   "why": "Color edge (0.29\u20133.58 mg/m\u00b3) lines up with a 71.2\u201376.3\u00b0F break 2 nm away; mahi follow color/weed edges."
+  },
+  "marlin": {
+   "lat": 27.125,
+   "lon": -86.625,
+   "ll": "27\u00b007.5'N 86\u00b037.5'W",
+   "nm": 194.4,
+   "bearing": 165,
+   "depth_ft": 10122,
+   "near": {
+    "name": "Lloyd Ridge",
+    "nm": 25.9
+   },
+   "low_cm": 2.7,
+   "high_cm": 22.1,
+   "why": "Edge of the high (warm-core) water: height 2.7 to 22.1 cm; blue water and bait collect on these eddy edges."
+  },
+  "tuna": {
+   "lat": 28.267,
+   "lon": -88.399,
+   "ll": "28\u00b016.0'N 88\u00b023.9'W",
+   "nm": 127.4,
+   "bearing": 200,
+   "depth_ft": 6076,
+   "near": {
+    "name": "Thunder Hawk",
+    "nm": 0.0
+   },
+   "rig": "Thunder Hawk",
+   "sst_f": 78.5,
+   "why": "Warmest deepwater rig water (78.5\u00b0F at Thunder Hawk); tuna hold on the deep rigs."
+  }
+ }
+}
