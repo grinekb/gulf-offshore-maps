@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-06T06:45:00-06:00",
+  "updated": "2026-12-07T06:50:00-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-03-mobile-tensaw-delta-tale-of-two-deltas",
+      "headline": "Gulf Coast Media looks at growth, dredging and the health of the Mobile-Tensaw Delta",
+      "source": "Gulf Coast Media",
+      "source_url": "https://gulfcoastmedia.com/stories/delta-in-danger-conservation-development-show-tale-of-two-deltas-as-impact-measurement-remains,360041",
+      "published": "2026-12-03T16:10:00-06:00",
+      "category": "Conservation",
+      "summary": "A Gulf Coast Media feature takes a hard look at the Mobile-Tensaw Delta just north of Mobile Bay, contrasting the largely forested Tensaw side with the port and industrial shoreline to the west, a split one Nature Conservancy consultant calls a \"tale of two deltas.\" The piece ties Baldwin County's rapid growth, from about 141,000 residents in 2000 to more than 265,000 by 2025, to concerns about stormwater runoff, sediment and wastewater reaching the delta, and longtime Tensaw River shrimper Droopy Williams says he now catches fewer and smaller shrimp than he used to. It also covers the debate over where Mobile Ship Channel dredge material should go, with Mobile Baykeeper arguing that open-water placement can smother seagrass and oyster habitat in the bay.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-07"
+    },
     {
       "id": "2026-12-04-alabama-saltwater-report-delta-winter",
       "headline": "Alabama Saltwater Fishing Report: winter trout and redfish in the Delta, plus CCA memorial reefs",
