@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-07 07:20 CT",
+ "updated": "2026-12-08 07:23 CT",
  "dates": [
+  "2026-12-08",
   "2026-12-07",
   "2026-12-06",
   "2026-12-05",
@@ -16,6 +17,49 @@
   "2026-11-25"
  ],
  "days": [
+  {
+   "date": "2026-12-08",
+   "dow": "Tue Dec 8, 2026",
+   "maps": [
+    "chl_gulf",
+    "chl_perdido",
+    "currents_gulf",
+    "currents_perdido",
+    "salinity_gulf",
+    "salinity_perdido",
+    "salinity_sat_gulf",
+    "salinity_sat_perdido",
+    "ssh_gulf",
+    "ssh_perdido",
+    "sst_alt_gulf",
+    "sst_alt_perdido",
+    "sst_blend_gulf",
+    "sst_blend_perdido",
+    "sst_gulf",
+    "sst_perdido"
+   ],
+   "picks_img": true,
+   "values": [
+    "chl",
+    "currents",
+    "salinity",
+    "salinity_sat",
+    "ssh",
+    "sst",
+    "sst_alt",
+    "sst_blend"
+   ],
+   "bytes": 2378115,
+   "picks": {
+    "marlin": "27°37.5'N 86°52.5'W · 162 nm @ 167° · near Lloyd Ridge",
+    "wahoo": "30°04.5'N 86°49.5'W · 40 nm @ 106° · near Oriskany",
+    "mahi": "28°57.0'N 88°55.5'W · 106 nm @ 223° · near Na Kika",
+    "tuna": "28°20.5'N 88°15.9'W · 121 nm @ 198° · near Blind Faith"
+   },
+   "fallback": {},
+   "moon": "New Moon 0%",
+   "rating": 3
+  },
   {
    "date": "2026-12-07",
    "dow": "Mon Dec 7, 2026",

@@ -1,0 +1,310 @@
+{
+ "place": "Perdido Pass, AL",
+ "lat": 30.2583,
+ "lon": -87.5567,
+ "tz": "America/Chicago (CT)",
+ "generated": "2026-12-08 07:23 CT",
+ "method": "Majors = moon overhead/underfoot \u00b11 h; minors = moonrise/moonset \u00b130 min (PyEphem). Rating 1-3: +1 near new/full moon, +1 if a period lines up with sunrise/sunset.",
+ "days": [
+  {
+   "date": "2026-12-08",
+   "dow": "Tue",
+   "sunrise": "6:34 AM",
+   "sunset": "4:50 PM",
+   "moon_phase": "New Moon",
+   "illumination_pct": 0,
+   "moon_age_days": 29.5,
+   "rating": 3,
+   "periods": [
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-08T06:23-06:00",
+     "start": "2026-12-08T05:53-06:00",
+     "end": "2026-12-08T06:53-06:00",
+     "label": "5:53 AM \u2013 6:53 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-08T11:24-06:00",
+     "start": "2026-12-08T10:24-06:00",
+     "end": "2026-12-08T12:24-06:00",
+     "label": "10:24 AM \u2013 12:24 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-08T16:24-06:00",
+     "start": "2026-12-08T15:54-06:00",
+     "end": "2026-12-08T16:54-06:00",
+     "label": "3:54 PM \u2013 4:54 PM"
+    },
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-08T23:50-06:00",
+     "start": "2026-12-08T22:50-06:00",
+     "end": "2026-12-09T00:50-06:00",
+     "label": "10:50 PM \u2013 12:50 AM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "dow": "Wed",
+   "sunrise": "6:34 AM",
+   "sunset": "4:50 PM",
+   "moon_phase": "New Moon",
+   "illumination_pct": 1,
+   "moon_age_days": 0.7,
+   "rating": 3,
+   "periods": [
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-09T07:17-06:00",
+     "start": "2026-12-09T06:47-06:00",
+     "end": "2026-12-09T07:47-06:00",
+     "label": "6:47 AM \u2013 7:47 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-09T12:16-06:00",
+     "start": "2026-12-09T11:16-06:00",
+     "end": "2026-12-09T13:16-06:00",
+     "label": "11:16 AM \u2013 1:16 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-09T17:15-06:00",
+     "start": "2026-12-09T16:45-06:00",
+     "end": "2026-12-09T17:45-06:00",
+     "label": "4:45 PM \u2013 5:45 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "dow": "Thu",
+   "sunrise": "6:35 AM",
+   "sunset": "4:50 PM",
+   "moon_phase": "Waxing Crescent",
+   "illumination_pct": 3,
+   "moon_age_days": 1.7,
+   "rating": 2,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-10T00:42-06:00",
+     "start": "2026-12-09T23:42-06:00",
+     "end": "2026-12-10T01:42-06:00",
+     "label": "11:42 PM \u2013 1:42 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-10T08:06-06:00",
+     "start": "2026-12-10T07:36-06:00",
+     "end": "2026-12-10T08:36-06:00",
+     "label": "7:36 AM \u2013 8:36 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-10T13:07-06:00",
+     "start": "2026-12-10T12:07-06:00",
+     "end": "2026-12-10T14:07-06:00",
+     "label": "12:07 PM \u2013 2:07 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-10T18:10-06:00",
+     "start": "2026-12-10T17:40-06:00",
+     "end": "2026-12-10T18:40-06:00",
+     "label": "5:40 PM \u2013 6:40 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "dow": "Fri",
+   "sunrise": "6:36 AM",
+   "sunset": "4:50 PM",
+   "moon_phase": "Waxing Crescent",
+   "illumination_pct": 7,
+   "moon_age_days": 2.7,
+   "rating": 2,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-11T01:32-06:00",
+     "start": "2026-12-11T00:32-06:00",
+     "end": "2026-12-11T02:32-06:00",
+     "label": "12:32 AM \u2013 2:32 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-11T08:50-06:00",
+     "start": "2026-12-11T08:20-06:00",
+     "end": "2026-12-11T09:20-06:00",
+     "label": "8:20 AM \u2013 9:20 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-11T13:56-06:00",
+     "start": "2026-12-11T12:56-06:00",
+     "end": "2026-12-11T14:56-06:00",
+     "label": "12:56 PM \u2013 2:56 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-11T19:06-06:00",
+     "start": "2026-12-11T18:36-06:00",
+     "end": "2026-12-11T19:36-06:00",
+     "label": "6:36 PM \u2013 7:36 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "dow": "Sat",
+   "sunrise": "6:36 AM",
+   "sunset": "4:51 PM",
+   "moon_phase": "Waxing Crescent",
+   "illumination_pct": 12,
+   "moon_age_days": 3.7,
+   "rating": 2,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-12T02:20-06:00",
+     "start": "2026-12-12T01:20-06:00",
+     "end": "2026-12-12T03:20-06:00",
+     "label": "1:20 AM \u2013 3:20 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-12T09:29-06:00",
+     "start": "2026-12-12T08:59-06:00",
+     "end": "2026-12-12T09:59-06:00",
+     "label": "8:59 AM \u2013 9:59 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-12T14:43-06:00",
+     "start": "2026-12-12T13:43-06:00",
+     "end": "2026-12-12T15:43-06:00",
+     "label": "1:43 PM \u2013 3:43 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-12T20:03-06:00",
+     "start": "2026-12-12T19:33-06:00",
+     "end": "2026-12-12T20:33-06:00",
+     "label": "7:33 PM \u2013 8:33 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "dow": "Sun",
+   "sunrise": "6:37 AM",
+   "sunset": "4:51 PM",
+   "moon_phase": "Waxing Crescent",
+   "illumination_pct": 19,
+   "moon_age_days": 4.7,
+   "rating": 1,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-13T03:06-06:00",
+     "start": "2026-12-13T02:06-06:00",
+     "end": "2026-12-13T04:06-06:00",
+     "label": "2:06 AM \u2013 4:06 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-13T10:03-06:00",
+     "start": "2026-12-13T09:33-06:00",
+     "end": "2026-12-13T10:33-06:00",
+     "label": "9:33 AM \u2013 10:33 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-13T15:28-06:00",
+     "start": "2026-12-13T14:28-06:00",
+     "end": "2026-12-13T16:28-06:00",
+     "label": "2:28 PM \u2013 4:28 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-13T20:59-06:00",
+     "start": "2026-12-13T20:29-06:00",
+     "end": "2026-12-13T21:29-06:00",
+     "label": "8:29 PM \u2013 9:29 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "dow": "Mon",
+   "sunrise": "6:38 AM",
+   "sunset": "4:51 PM",
+   "moon_phase": "Waxing Crescent",
+   "illumination_pct": 27,
+   "moon_age_days": 5.7,
+   "rating": 2,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-14T03:50-06:00",
+     "start": "2026-12-14T02:50-06:00",
+     "end": "2026-12-14T04:50-06:00",
+     "label": "2:50 AM \u2013 4:50 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-14T10:33-06:00",
+     "start": "2026-12-14T10:03-06:00",
+     "end": "2026-12-14T11:03-06:00",
+     "label": "10:03 AM \u2013 11:03 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-14T16:11-06:00",
+     "start": "2026-12-14T15:11-06:00",
+     "end": "2026-12-14T17:11-06:00",
+     "label": "3:11 PM \u2013 5:11 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-14T21:54-06:00",
+     "start": "2026-12-14T21:24-06:00",
+     "end": "2026-12-14T22:24-06:00",
+     "label": "9:24 PM \u2013 10:24 PM"
+    }
+   ]
+  }
+ ]
+}
