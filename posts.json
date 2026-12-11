@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-10T06:45:00-06:00",
+  "updated": "2026-12-11T06:45:00-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-11-alabama-mrd-2026-year-review",
+      "headline": "Alabama Marine Resources looks back on 2026: bigger red snapper, short oyster season, new ramp work ahead",
+      "source": "Outdoor Alabama (ADCNR)",
+      "source_url": "https://www.outdooralabama.com/articles/mrd-looking-forward-after-2026-produced-mixed-bag",
+      "published": "2026-12-10",
+      "category": "Fishing",
+      "summary": "In a year-end review, ADCNR's Marine Resources Division said red snapper checked at the dock by state staff ran about three-quarters of a pound heavier on average than in 2025, though that helped Alabama reach its 664,554-pound quota and close the season on Nov. 16. The disappointment was a fall oyster season that lasted only 12 days, and the division is working with Auburn and Dauphin Island Sea Lab researchers on oyster and Mobile Bay studies. On access, new ramps and piers were finished at Billy Goat Hole on Dauphin Island, Viewpoint Boat Ramp in Baldwin County is slated for an overhaul in 2027, and a Boggy Point ramp renovation in Orange Beach is expected to start in spring 2028.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-11"
+    },
     {
       "id": "2026-12-10-orange-beach-charter-aeds",
       "headline": "Orange Beach charter captains add defibrillators to boats through shared-cost program",
