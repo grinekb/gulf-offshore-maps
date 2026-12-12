@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-11 07:21 CT",
+ "updated": "2026-12-12 07:18 CT",
  "dates": [
+  "2026-12-12",
   "2026-12-11",
   "2026-12-10",
   "2026-12-09",
@@ -20,6 +21,49 @@
   "2026-11-25"
  ],
  "days": [
+  {
+   "date": "2026-12-12",
+   "dow": "Sat Dec 12, 2026",
+   "maps": [
+    "chl_gulf",
+    "chl_perdido",
+    "currents_gulf",
+    "currents_perdido",
+    "salinity_gulf",
+    "salinity_perdido",
+    "salinity_sat_gulf",
+    "salinity_sat_perdido",
+    "ssh_gulf",
+    "ssh_perdido",
+    "sst_alt_gulf",
+    "sst_alt_perdido",
+    "sst_blend_gulf",
+    "sst_blend_perdido",
+    "sst_gulf",
+    "sst_perdido"
+   ],
+   "picks_img": true,
+   "values": [
+    "chl",
+    "currents",
+    "salinity",
+    "salinity_sat",
+    "ssh",
+    "sst",
+    "sst_alt",
+    "sst_blend"
+   ],
+   "bytes": 2297641,
+   "picks": {
+    "marlin": "27°22.5'N 87°37.5'W · 173 nm @ 181° · near Lloyd Ridge",
+    "wahoo": "29°04.5'N 88°49.5'W · 97 nm @ 223° · near Ram Powell",
+    "mahi": "28°34.5'N 89°33.8'W · 146 nm @ 227° · near Mars",
+    "tuna": "28°34.4'N 87°56.1'W · 103 nm @ 191° · near Appomattox"
+   },
+   "fallback": {},
+   "moon": "Waxing Crescent 12%",
+   "rating": 2
+  },
   {
    "date": "2026-12-11",
    "dow": "Fri Dec 11, 2026",
