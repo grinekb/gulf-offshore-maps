@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-18T06:41:21-06:00",
+  "updated": "2026-12-19T06:35:24-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-19-portersville-bay-shellfish-closure",
+      "headline": "Alabama closes Portersville Bay and other Area II shellfish waters to oyster harvesting over bacteria concerns",
+      "source": "South Alabama News",
+      "source_url": "https://southalnews.com/portersville-bay-area-ii-shellfish-waters-closed-mobile-county/",
+      "published": "2026-12-19T02:20:31-06:00",
+      "category": "Fishing",
+      "summary": "The Alabama Department of Public Health closed shellfish growing waters in Area II of Mobile County, including Portersville Bay near Bayou La Batre and Coden, at 4 p.m. on Dec. 18 after sampling pointed to possible bacterial contamination of the oyster beds. The closure stops harvesting in those waters, including off-bottom oyster farms, and stays in effect until follow-up testing shows bacteria levels are back within acceptable limits. Oysters already in commercial channels from other approved waters are not affected.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-19"
+    },
     {
       "id": "2026-12-18-mobile-bay-thin-layer-placement-limits",
       "headline": "House-passed water bill would limit where Mobile ship channel dredge spoil can go in Mobile Bay",
