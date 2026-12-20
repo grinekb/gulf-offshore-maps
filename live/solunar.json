@@ -3,53 +3,9 @@
  "lat": 30.2583,
  "lon": -87.5567,
  "tz": "America/Chicago (CT)",
- "generated": "2026-12-19 07:16 CT",
+ "generated": "2026-12-20 07:18 CT",
  "method": "Majors = moon overhead/underfoot \u00b11 h; minors = moonrise/moonset \u00b130 min (PyEphem). Rating 1-3: +1 near new/full moon, +1 if a period lines up with sunrise/sunset.",
  "days": [
-  {
-   "date": "2026-12-19",
-   "dow": "Sat",
-   "sunrise": "6:41 AM",
-   "sunset": "4:53 PM",
-   "moon_phase": "Waxing Gibbous",
-   "illumination_pct": 76,
-   "moon_age_days": 10.7,
-   "rating": 2,
-   "periods": [
-    {
-     "type": "minor",
-     "event": "Moonset",
-     "center": "2026-12-19T01:46-06:00",
-     "start": "2026-12-19T01:16-06:00",
-     "end": "2026-12-19T02:16-06:00",
-     "label": "1:16 AM \u2013 2:16 AM"
-    },
-    {
-     "type": "major",
-     "event": "Moon underfoot",
-     "center": "2026-12-19T07:26-06:00",
-     "start": "2026-12-19T06:26-06:00",
-     "end": "2026-12-19T08:26-06:00",
-     "label": "6:26 AM \u2013 8:26 AM"
-    },
-    {
-     "type": "minor",
-     "event": "Moonrise",
-     "center": "2026-12-19T13:01-06:00",
-     "start": "2026-12-19T12:31-06:00",
-     "end": "2026-12-19T13:31-06:00",
-     "label": "12:31 PM \u2013 1:31 PM"
-    },
-    {
-     "type": "major",
-     "event": "Moon overhead",
-     "center": "2026-12-19T19:52-06:00",
-     "start": "2026-12-19T18:52-06:00",
-     "end": "2026-12-19T20:52-06:00",
-     "label": "6:52 PM \u2013 8:52 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-20",
    "dow": "Sun",
@@ -303,6 +259,50 @@
      "start": "2026-12-25T18:30-06:00",
      "end": "2026-12-25T19:30-06:00",
      "label": "6:30 PM \u2013 7:30 PM"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "dow": "Sat",
+   "sunrise": "6:44 AM",
+   "sunset": "4:57 PM",
+   "moon_phase": "Waning Gibbous",
+   "illumination_pct": 90,
+   "moon_age_days": 17.7,
+   "rating": 2,
+   "periods": [
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2026-12-26T02:09-06:00",
+     "start": "2026-12-26T01:09-06:00",
+     "end": "2026-12-26T03:09-06:00",
+     "label": "1:09 AM \u2013 3:09 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2026-12-26T09:09-06:00",
+     "start": "2026-12-26T08:39-06:00",
+     "end": "2026-12-26T09:39-06:00",
+     "label": "8:39 AM \u2013 9:39 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2026-12-26T14:37-06:00",
+     "start": "2026-12-26T13:37-06:00",
+     "end": "2026-12-26T15:37-06:00",
+     "label": "1:37 PM \u2013 3:37 PM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2026-12-26T20:12-06:00",
+     "start": "2026-12-26T19:42-06:00",
+     "end": "2026-12-26T20:42-06:00",
+     "label": "7:42 PM \u2013 8:42 PM"
     }
    ]
   }
