@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_ct": "2026-12-21 07:19 CT",
+ "generated_ct": "2026-12-21 14:22 CT",
  "layers": {
   "currents": {
    "label": "Currents",
@@ -54,64 +54,48 @@
   },
   "sst_blend": {
    "label": "SST blend",
-   "image_time": "2026-12-17 (daily analysis)",
-   "source": "noaacwBLENDEDsstDNDaily (Geo-Polar 5 km, gap-free) via ERDDAP",
+   "image_time": "2026-12-20 (daily analysis)",
+   "source": "jplMURSST41 (JPL MUR 0.01\u00b0, gap-free) via ERDDAP",
    "files": {
     "gulf": "sst_blend_gulf.png",
     "perdido": "sst_blend_perdido.png"
    },
-   "data_date": "2026-12-17",
-   "fallback": true,
-   "fallback_kind": "prior_day",
-   "fallback_from": "2026-12-19",
-   "fallback_reason": "newest noaacwBLENDEDsstDNDaily failed: noaacwBLENDEDsstDNDaily: 404 \n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" class=\"h-100\">\n  <meta http-equiv=\"content-type\""
+   "data_date": "2026-12-20",
+   "fallback": false
   },
   "chl": {
    "label": "Chlorophyll",
-   "image_time": "composite 2026-12-15 to 2026-12-16",
+   "image_time": "composite 2026-12-17 to 2026-12-19",
    "source": "NOAA CoastWatch ERDDAP (OLCI, MODIS, VIIRS chlorophyll)",
    "files": {
     "gulf": "chl_gulf.png",
     "perdido": "chl_perdido.png"
    },
-   "data_date": "2026-12-16",
-   "fallback": true,
-   "fallback_kind": "prior_day",
-   "fallback_from": "2026-12-19",
-   "fallback_reason": "no chlorophyll"
+   "data_date": "2026-12-19",
+   "fallback": false
   },
   "ssh": {
    "label": "Altimetry",
-   "image_time": "2026-12-17",
+   "image_time": "2026-12-20",
    "source": "NOAA CoastWatch ERDDAP noaacwBLENDEDsshDaily + noaacwBLENDEDNRTcurrentsDaily",
    "files": {
     "gulf": "ssh_gulf.png",
     "perdido": "ssh_perdido.png"
    },
-   "data_date": "2026-12-17",
-   "fallback": true,
-   "fallback_kind": "prior_day",
-   "fallback_from": "2026-12-19",
-   "fallback_reason": "newest noaacwBLENDEDsshDaily failed: noaacwBLENDEDsshDaily: 404 \n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" class=\"h-100\">\n  <meta http-equiv=\"content-type\" c"
+   "data_date": "2026-12-20",
+   "fallback": false
   },
   "salinity_sat": {
    "label": "Salinity satellite",
-   "image_time": "2026-12-17",
+   "image_time": "2026-12-19",
    "source": "noaacwSMAPsssDaily (SMAP 0.25\u00b0) via ERDDAP",
    "files": {
     "gulf": "salinity_sat_gulf.png",
     "perdido": "salinity_sat_perdido.png"
    },
-   "data_date": "2026-12-17",
-   "fallback": true,
-   "fallback_kind": "prior_day",
-   "fallback_from": "2026-12-19",
-   "fallback_reason": "newest noaacwSMAPsssDaily failed: noaacwSMAPsssDaily: 404 \n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" class=\"h-100\">\n  <meta http-equiv=\"content-type\" cont"
+   "data_date": "2026-12-19",
+   "fallback": false
   }
  },
- "errors": {
-  "sst_blend": "newest noaacwBLENDEDsstDNDaily failed: noaacwBLENDEDsstDNDaily: 404 \n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" class=\"h-100\">\n  <meta http-equiv=\"content-type\"",
-  "chl": "no chlorophyll",
-  "ssh": "newest noaacwBLENDEDsshDaily failed: noaacwBLENDEDsshDaily: 404 \n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" class=\"h-100\">\n  <meta http-equiv=\"content-type\" c"
- }
+ "errors": {}
 }

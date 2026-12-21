@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 07:22 CT",
+ "updated": "2026-12-21 14:23 CT",
  "dates": [
   "2026-12-21",
   "2026-12-20",
@@ -62,20 +62,16 @@
     "sst_alt",
     "sst_blend"
    ],
-   "bytes": 2391405,
+   "bytes": 2334673,
    "picks": {
-    "marlin": "27°52.5'N 86°52.5'W · 148 nm @ 166° · near Lloyd Ridge",
-    "wahoo": "28°52.5'N 88°58.5'W · 111 nm @ 222° · near Na Kika",
-    "mahi": "28°41.3'N 89°15.8'W · 130 nm @ 224° · near Mars",
+    "marlin": "27°37.5'N 86°37.5'W · 166 nm @ 163° · near Lloyd Ridge",
+    "wahoo": "28°57.6'N 89°00.6'W · 109 nm @ 225° · near Na Kika",
+    "mahi": "29°01.5'N 88°42.0'W · 95 nm @ 219° · near Ram Powell",
     "tuna": "28°20.5'N 88°15.9'W · 121 nm @ 198° · near Blind Faith"
    },
    "fallback": {
     "sst": "2026-12-18",
-    "sst_alt": "2026-12-17",
-    "sst_blend": "2026-12-17",
-    "chl": "2026-12-16",
-    "ssh": "2026-12-17",
-    "salinity_sat": "2026-12-17"
+    "sst_alt": "2026-12-17"
    },
    "moon": "Waxing Gibbous 92%",
    "rating": 2
