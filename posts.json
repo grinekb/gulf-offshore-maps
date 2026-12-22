@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-21T06:37:24-06:00",
+  "updated": "2026-12-22T06:33:13-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-22-birdon-pensacola-port-shipbuilding",
+      "headline": "Nearly $49 million federal grant to help launch Birdon shipbuilding hub at the Port of Pensacola",
+      "source": "WEAR",
+      "source_url": "https://weartv.com/news/local/nearly-489m-federal-grant-to-help-launch-birdon-shipbuilding-hub-at-pensacola-port",
+      "published": "2026-12-18T17:05:00-06:00",
+      "category": "Boating industry",
+      "summary": "WEAR reports that the U.S. Economic Development Administration plans to put $48.9 million in disaster supplemental funding toward a maritime shipbuilding alliance at the Port of Pensacola, where Birdon America is set to become the main tenant. About $33 million would go to Birdon's operations, $12 million would repair Berth 6, which has been closed to cargo since 2010, and $3.9 million would expand shipbuilding-related training at Pensacola State College and the University of West Florida. City officials said the project is meant to bring vessel construction to Pensacola Bay and create long-term maritime jobs.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-22"
+    },
     {
       "id": "2026-12-21-senate-passes-wrda-mobile-bay-thin-layer-limits",
       "headline": "Senate passes water bill limiting thin-layer placement of dredged material in Mobile Bay",
