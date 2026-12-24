@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-24",
+ "generated_ct": "2026-12-24 07:13 CT",
+ "layers": {
+  "sst_blend": {
+   "label": "SST blend",
+   "image_time": "2026-12-23 (daily analysis)",
+   "source": "noaacwBLENDEDsstDNDaily (Geo-Polar 5 km, gap-free) via ERDDAP",
+   "files": {
+    "gulf": "sst_blend_gulf.png",
+    "perdido": "sst_blend_perdido.png"
+   },
+   "data_date": "2026-12-23",
+   "fallback": false
+  },
+  "chl": {
+   "label": "Chlorophyll",
+   "image_time": "composite 2026-12-20 to 2026-12-22",
+   "source": "NOAA CoastWatch ERDDAP (OLCI, MODIS, VIIRS chlorophyll)",
+   "files": {
+    "gulf": "chl_gulf.png",
+    "perdido": "chl_perdido.png"
+   },
+   "data_date": "2026-12-22",
+   "fallback": false
+  },
+  "ssh": {
+   "label": "Altimetry",
+   "image_time": "2026-12-22",
+   "source": "NOAA CoastWatch ERDDAP noaacwBLENDEDsshDaily + noaacwBLENDEDNRTcurrentsDaily",
+   "files": {
+    "gulf": "ssh_gulf.png",
+    "perdido": "ssh_perdido.png"
+   },
+   "data_date": "2026-12-22",
+   "fallback": false
+  },
+  "currents": {
+   "label": "Currents",
+   "image_time": "Wed Dec 23 6:00 PM CT",
+   "source": "NOAA NCEP RTOFS rtofs_20261224_n000_prog.nc",
+   "files": {
+    "gulf": "currents_gulf.png",
+    "perdido": "currents_perdido.png"
+   },
+   "data_date": "2026-12-24",
+   "fallback": false
+  },
+  "salinity": {
+   "label": "Salinity",
+   "image_time": "Wed Dec 23 6:00 PM CT",
+   "source": "NOAA NCEP RTOFS rtofs_20261224_n000_prog.nc",
+   "files": {
+    "gulf": "salinity_gulf.png",
+    "perdido": "salinity_perdido.png"
+   },
+   "data_date": "2026-12-24",
+   "fallback": false
+  },
+  "salinity_sat": {
+   "label": "Salinity satellite",
+   "image_time": "2026-12-22",
+   "source": "noaacwSMAPsssDaily (SMAP 0.25\u00b0) via ERDDAP",
+   "files": {
+    "gulf": "salinity_sat_gulf.png",
+    "perdido": "salinity_sat_perdido.png"
+   },
+   "data_date": "2026-12-22",
+   "fallback": false
+  },
+  "sst": {
+   "label": "SST",
+   "image_time": "Fri Dec 18 1:26 AM CT",
+   "source": "NOAA CoastWatch ERDDAP noaacwLEOACSPOSSTL3SnrtPMNight 2026-12-18",
+   "files": {
+    "gulf": "sst_gulf.png",
+    "perdido": "sst_perdido.png"
+   },
+   "data_date": "2026-12-18",
+   "fallback": true,
+   "fallback_kind": "prior_day",
+   "fallback_from": "2026-12-19",
+   "fallback_reason": "no clear-enough satellite pass in the last 7 days"
+  },
+  "sst_alt": {
+   "label": "SST alt pass",
+   "image_time": "Thu Dec 17 1:01 PM CT",
+   "source": "NOAA CoastWatch ERDDAP noaacwLEOACSPOSSTL3SnrtPMDay 2026-12-17",
+   "files": {
+    "gulf": "sst_alt_gulf.png",
+    "perdido": "sst_alt_perdido.png"
+   },
+   "data_date": "2026-12-17",
+   "fallback": true,
+   "fallback_kind": "prior_day",
+   "fallback_from": "2026-12-19",
+   "fallback_reason": "no clear-enough satellite pass in the last 7 days"
+  }
+ },
+ "errors": {}
+}
