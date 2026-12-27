@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-26 07:20 CT",
+ "updated": "2026-12-27 07:18 CT",
  "dates": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
@@ -35,6 +36,49 @@
   "2026-11-25"
  ],
  "days": [
+  {
+   "date": "2026-12-27",
+   "dow": "Sun Dec 27, 2026",
+   "maps": [
+    "chl_gulf",
+    "chl_perdido",
+    "currents_gulf",
+    "currents_perdido",
+    "salinity_gulf",
+    "salinity_perdido",
+    "salinity_sat_gulf",
+    "salinity_sat_perdido",
+    "ssh_gulf",
+    "ssh_perdido",
+    "sst_alt_gulf",
+    "sst_alt_perdido",
+    "sst_blend_gulf",
+    "sst_blend_perdido",
+    "sst_gulf",
+    "sst_perdido"
+   ],
+   "picks_img": true,
+   "values": [
+    "chl",
+    "currents",
+    "salinity",
+    "salinity_sat",
+    "ssh",
+    "sst",
+    "sst_alt",
+    "sst_blend"
+   ],
+   "bytes": 2104807,
+   "picks": {
+    "marlin": "27°22.5'N 87°37.5'W · 173 nm @ 181° · near Lloyd Ridge",
+    "wahoo": "28°52.5'N 88°58.5'W · 111 nm @ 222° · near Na Kika",
+    "mahi": "27°31.5'N 88°44.3'W · 176 nm @ 201° · near Ursa",
+    "tuna": "28°16.0'N 88°23.9'W · 127 nm @ 200° · near Thunder Hawk"
+   },
+   "fallback": {},
+   "moon": "Waning Gibbous 81%",
+   "rating": 1
+  },
   {
    "date": "2026-12-26",
    "dow": "Sat Dec 26, 2026",
