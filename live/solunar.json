@@ -3,53 +3,9 @@
  "lat": 30.2583,
  "lon": -87.5567,
  "tz": "America/Chicago (CT)",
- "generated": "2026-12-27 07:18 CT",
+ "generated": "2026-12-28 07:25 CT",
  "method": "Majors = moon overhead/underfoot \u00b11 h; minors = moonrise/moonset \u00b130 min (PyEphem). Rating 1-3: +1 near new/full moon, +1 if a period lines up with sunrise/sunset.",
  "days": [
-  {
-   "date": "2026-12-27",
-   "dow": "Sun",
-   "sunrise": "6:44 AM",
-   "sunset": "4:57 PM",
-   "moon_phase": "Waning Gibbous",
-   "illumination_pct": 81,
-   "moon_age_days": 18.7,
-   "rating": 1,
-   "periods": [
-    {
-     "type": "major",
-     "event": "Moon overhead",
-     "center": "2026-12-27T03:04-06:00",
-     "start": "2026-12-27T02:04-06:00",
-     "end": "2026-12-27T04:04-06:00",
-     "label": "2:04 AM \u2013 4:04 AM"
-    },
-    {
-     "type": "minor",
-     "event": "Moonset",
-     "center": "2026-12-27T09:47-06:00",
-     "start": "2026-12-27T09:17-06:00",
-     "end": "2026-12-27T10:17-06:00",
-     "label": "9:17 AM \u2013 10:17 AM"
-    },
-    {
-     "type": "major",
-     "event": "Moon underfoot",
-     "center": "2026-12-27T15:30-06:00",
-     "start": "2026-12-27T14:30-06:00",
-     "end": "2026-12-27T16:30-06:00",
-     "label": "2:30 PM \u2013 4:30 PM"
-    },
-    {
-     "type": "minor",
-     "event": "Moonrise",
-     "center": "2026-12-27T21:20-06:00",
-     "start": "2026-12-27T20:50-06:00",
-     "end": "2026-12-27T21:50-06:00",
-     "label": "8:50 PM \u2013 9:50 PM"
-    }
-   ]
-  },
   {
    "date": "2026-12-28",
    "dow": "Mon",
@@ -303,6 +259,50 @@
      "start": "2027-01-02T19:06-06:00",
      "end": "2027-01-02T21:06-06:00",
      "label": "7:06 PM \u2013 9:06 PM"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "dow": "Sun",
+   "sunrise": "6:46 AM",
+   "sunset": "5:02 PM",
+   "moon_phase": "Waning Crescent",
+   "illumination_pct": 15,
+   "moon_age_days": 25.7,
+   "rating": 1,
+   "periods": [
+    {
+     "type": "minor",
+     "event": "Moonrise",
+     "center": "2027-01-03T03:20-06:00",
+     "start": "2027-01-03T02:50-06:00",
+     "end": "2027-01-03T03:50-06:00",
+     "label": "2:50 AM \u2013 3:50 AM"
+    },
+    {
+     "type": "major",
+     "event": "Moon overhead",
+     "center": "2027-01-03T08:30-06:00",
+     "start": "2027-01-03T07:30-06:00",
+     "end": "2027-01-03T09:30-06:00",
+     "label": "7:30 AM \u2013 9:30 AM"
+    },
+    {
+     "type": "minor",
+     "event": "Moonset",
+     "center": "2027-01-03T13:37-06:00",
+     "start": "2027-01-03T13:07-06:00",
+     "end": "2027-01-03T14:07-06:00",
+     "label": "1:07 PM \u2013 2:07 PM"
+    },
+    {
+     "type": "major",
+     "event": "Moon underfoot",
+     "center": "2027-01-03T20:55-06:00",
+     "start": "2027-01-03T19:55-06:00",
+     "end": "2027-01-03T21:55-06:00",
+     "label": "7:55 PM \u2013 9:55 PM"
     }
    ]
   }
