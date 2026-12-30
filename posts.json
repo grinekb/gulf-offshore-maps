@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T06:32:04-06:00",
+  "updated": "2026-12-30T06:38:02-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-30-portersville-bay-shellfish-waters-reopened",
+      "headline": "Alabama reopens Portersville Bay and other Mobile Bay shellfish waters to oyster harvesting",
+      "source": "Alabama Department of Public Health",
+      "source_url": "https://alabamapublichealth.gov/blog/2026/12/nr-28.html",
+      "published": "2026-12-28",
+      "category": "Fishing",
+      "summary": "The Alabama Department of Public Health said portions of Mobile Bay that were closed to oyster harvesting on Dec. 18, including Portersville Bay, have reopened. The reopening order took effect at noon on Dec. 23. Public oyster reefs are still managed by the Marine Resources Division of the Alabama Department of Conservation and Natural Resources, and harvesters are reminded to check with that division about which areas are open. The health department said it will continue monitoring bay waters and shellfish for bacteria.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-30"
+    },
     {
       "id": "2026-12-29-gulf-state-park-christmas-trees-dunes",
       "headline": "Gulf State Park is collecting bare Christmas trees in January to rebuild sand dunes in Gulf Shores",
