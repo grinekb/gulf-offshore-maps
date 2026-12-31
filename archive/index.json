@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 07:21 CT",
+ "updated": "2026-12-31 07:33 CT",
  "dates": [
   "2026-12-31",
   "2026-12-30",
@@ -72,7 +72,7 @@
     "sst_alt",
     "sst_blend"
    ],
-   "bytes": 2268676,
+   "bytes": 2268678,
    "picks": {
     "marlin": "27°22.5'N 87°22.5'W · 173 nm @ 177° · near Lloyd Ridge",
     "wahoo": "28°55.5'N 88°55.5'W · 107 nm @ 222° · near Na Kika",
