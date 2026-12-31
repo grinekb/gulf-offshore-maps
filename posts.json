@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-30T06:38:02-06:00",
+  "updated": "2026-12-31T06:36:43-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2026-12-31-mississippi-triggerfish-close-red-drum-open",
+      "headline": "Mississippi closes recreational gray triggerfish harvest and opens commercial red drum season on Jan. 1",
+      "source": "Mississippi Department of Marine Resources",
+      "source_url": "https://dmr.ms.gov/recreational-commercial-fishing-seasons-closing-opening-2/",
+      "published": "2026-12-30",
+      "category": "Fishing",
+      "summary": "The Mississippi Department of Marine Resources said recreational harvest of gray triggerfish will close in Mississippi territorial waters at 12:01 a.m. on Jan. 1, 2027. The same notice, issued from Biloxi on Dec. 30, said the commercial red drum season will open in those waters at that same time. The changes take effect on New Year's Day along the Mississippi Gulf Coast.",
+      "image": null,
+      "image_alt": null,
+      "added": "2026-12-31"
+    },
     {
       "id": "2026-12-30-portersville-bay-shellfish-waters-reopened",
       "headline": "Alabama reopens Portersville Bay and other Mobile Bay shellfish waters to oyster harvesting",
