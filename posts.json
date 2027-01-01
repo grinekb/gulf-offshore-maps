@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T06:36:43-06:00",
+  "updated": "2027-01-01T06:33:18-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2027-01-01-alabama-boat-registration-fee-restructure",
+      "headline": "Alabama folds the $5 boat registration fee into base fees on Jan. 1, with no higher total for boaters",
+      "source": "Orange Beach Alabama Website (OBA)",
+      "source_url": "https://www.obawebsite.com/new-alabama-laws-touch-classrooms-boats-and-phones",
+      "published": "2026-12-31",
+      "category": "Boating industry",
+      "summary": "A new Alabama law taking effect Jan. 1, 2027, rolls the separate $5 boat registration fee into the base fee for each vessel-length class. The Orange Beach Area report says the total cost should stay the same: the base fee becomes $23 for boats under 16 feet, $28 for boats from 16 to under 26 feet, $78 for boats from 26 to under 40 feet, and $103 for boats 40 feet or longer. A $2 issuance fee still applies to each registration certificate.",
+      "image": null,
+      "image_alt": null,
+      "added": "2027-01-01"
+    },
     {
       "id": "2026-12-31-mississippi-triggerfish-close-red-drum-open",
       "headline": "Mississippi closes recreational gray triggerfish harvest and opens commercial red drum season on Jan. 1",
