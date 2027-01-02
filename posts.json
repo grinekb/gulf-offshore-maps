@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01T06:33:18-06:00",
+  "updated": "2027-01-02T06:35:08-06:00",
   "area": "Orange Beach, AL and the nearby Alabama, Northwest Florida, and Mississippi coast",
   "posts": [
+    {
+      "id": "2027-01-02-gulf-coast-fishing-report-jan-2-8",
+      "headline": "Weekly report: sheepshead on Orange Beach pilings, trout and redfish on channel edges, and a short Florida red snapper window",
+      "source": "Gulf Coast Fishing Report",
+      "source_url": "https://gulfcoastfishingreport.com/reports/2027-01-02/",
+      "published": "2027-01-02",
+      "category": "Captains & Reports",
+      "summary": "Gulf Coast Fishing Report’s outlook for Jan. 2–8 covers Dauphin Island, Gulf Shores, Orange Beach, Perdido Key and Pensacola. Around Orange Beach and Perdido Key, it points anglers to the drop where a shallow flat meets a channel for speckled trout and to the shallow side of that edge for redfish, while sheepshead are the focus beside bridge pilings in Orange Beach and at Gulf State Park Pier. Surf anglers at Gulf Shores and Fort Morgan can work the near trough for whiting, and reef trips out of Pensacola are aimed at vermilion snapper holding above the bottom. The report says private anglers who fish and land in Florida may keep Gulf red snapper Jan. 2–4, with that harvest closing Jan. 5, and that Alabama’s private-angler season is closed.",
+      "image": null,
+      "image_alt": null,
+      "added": "2027-01-02"
+    },
     {
       "id": "2027-01-01-alabama-boat-registration-fee-restructure",
       "headline": "Alabama folds the $5 boat registration fee into base fees on Jan. 1, with no higher total for boaters",
